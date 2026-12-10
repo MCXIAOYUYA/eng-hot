@@ -1,4 +1,4 @@
-【每日5个地道表达】12月9日 周三
+【每日5个地道表达】12月10日 周四
 
 今天从 BBC / 外刊里挑了 5 个能直接用的表达👇
 
@@ -9,8 +9,8 @@
 5. get down to business —— 言归正传、开始谈正事（开会切入正题的经典句）
 
 📰 顺便读条新闻练语感:
-「Young Africans choosing to study and work in China」
-A new survey has revealed that more and more young Africans are opting to study and work in China.
+「Japan's Takaichi tops list of most powerful women」
+Japan's Prime Minister Sanae Takaichi has been named the world's most powerful woman.
 
 每天 5 分钟,读一条新闻 + 记 5 个表达 + 跟读一次,
 完整版和往期都在 ENG·HOT:https://mcxiaoyuya.github.io/eng-hot/
