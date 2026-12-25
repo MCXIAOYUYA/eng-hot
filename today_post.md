@@ -1,4 +1,4 @@
-【每日5个地道表达】12月24日 周四
+【每日5个地道表达】12月25日 周五
 
 今天从 BBC / 外刊里挑了 5 个能直接用的表达👇
 
@@ -9,8 +9,8 @@
 5. get down to business —— 言归正传、开始谈正事（开会切入正题的经典句）
 
 📰 顺便读条新闻练语感:
-「Star of Bethlehem may not have existed, says study」
-A historian of astronomy from MIT suggests that the Star of Bethlehem may not have existed.
+「Mosaic found where Aristotle taught Alexander the Great」
+Archaeologists in Greece have found a huge mosaic at a school where Aristotle taught Alexander the Great.
 
 每天 5 分钟,读一条新闻 + 记 5 个表达 + 跟读一次,
 完整版和往期都在 ENG·HOT:https://mcxiaoyuya.github.io/eng-hot/
